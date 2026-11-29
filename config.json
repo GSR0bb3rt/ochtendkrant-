@@ -1,0 +1,54 @@
+{
+  "titel": "Ochtendkrant",
+  "max_leeftijd_uren": 40,
+  "secties": [
+    {
+      "titel": "Amsterdam en beleid",
+      "bronnen": [
+        {
+          "naam": "Het Parool", "type": "rss", "betaalmuur": true,
+          "url": "https://www.parool.nl/voorpagina/rss.xml",
+          "max": 6, "alleen_met_zoekwoord": true,
+          "zoekwoorden": ["gemeenteraad", "wethouder", "burgemeester", "stadsdeel", "amsterdam-noord", "noord", "gemeente", "begroting", "subsidie", "bezuinig", "huisvesting", "onderwijs", "school", "muziek", "jongeren", "wijk", "college"]
+        }
+      ]
+    },
+    {
+      "titel": "Cultuur",
+      "bronnen": [
+        {
+          "naam": "de Volkskrant", "type": "rss", "betaalmuur": true,
+          "url": "https://www.volkskrant.nl/voorpagina/rss.xml",
+          "max": 4, "alleen_met_zoekwoord": true,
+          "zoekwoorden": ["muziek", "concert", "orkest", "festival", "theater", "film", "boek", "expositie", "museum", "cultuur", "podium", "opera", "dans", "kunst"]
+        },
+        {
+          "naam": "Het Parool", "type": "rss", "betaalmuur": true,
+          "url": "https://www.parool.nl/voorpagina/rss.xml",
+          "max": 3, "alleen_met_zoekwoord": true,
+          "zoekwoorden": ["muziek", "concert", "orkest", "festival", "theater", "film", "boek", "expositie", "museum", "cultuur", "podium", "opera", "dans", "kunst"]
+        },
+        { "naam": "The Guardian", "type": "guardian", "sectie": "culture", "max": 3 }
+      ]
+    },
+    {
+      "titel": "Wereld: politiek en economie",
+      "bronnen": [
+        {
+          "naam": "The Economist (this week)", "type": "rss", "betaalmuur": true,
+          "url": "https://www.economist.com/the-world-this-week/rss.xml",
+          "max": 8
+        },
+        { "naam": "The Guardian", "type": "guardian", "sectie": "world", "max": 4 },
+        { "naam": "The Guardian", "type": "guardian", "sectie": "business", "max": 3 }
+      ]
+    },
+    {
+      "titel": "Muziek in de wereld",
+      "bronnen": [
+        { "naam": "The Guardian", "type": "guardian", "sectie": "music", "max": 6 },
+        { "naam": "3voor12", "type": "rss", "url": "https://3voor12.vpro.nl/rss.xml", "max": 4 }
+      ]
+    }
+  ]
+}
